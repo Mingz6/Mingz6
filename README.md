@@ -13,16 +13,15 @@ Senior Software Engineer in Vancouver, Canada · Remote. I build production syst
 
 ## Featured Projects
 
-- [neuro-ming](https://github.com/Mingz6/neuro-ming) — AI VTuber assistant with voice cloning, personality engine, and multi-turn memory
-- [worker-center](https://github.com/Mingz6/worker-center) — Dockerized scheduled job runner with LLM triage and iMessage alerts
-- [pr-reviewer-daemon](https://github.com/Mingz6/pr-reviewer-daemon) — Autonomous AI code reviewer that polls GitHub and posts inline comments
-- [copilot-dev-os](https://github.com/Mingz6/copilot-dev-os) — Personal Dev OS for VS Code Copilot — instructions, skills, agents, and MCP integrations
-- [mcp-servers](https://github.com/Mingz6/mcp-servers) — Custom MCP servers (Teams, Outlook, WhatsApp, WeChat, iMessage, Discord, LinkedIn)
+- [mcp-servers](https://github.com/Mingz6/mcp-servers) — 15 MCP servers in TypeScript and Python (Teams, Outlook, Loop, IMAP mail, iMessage, WhatsApp, WeChat, Telegram, Discord, LinkedIn, Xiaohongshu and more) plus a shared Microsoft Graph auth library
+- [neuro-ming](https://github.com/Mingz6/neuro-ming) — AI VTuber assistant built one milestone at a time: a chatbot with a personality and voice output today, real-time voice input in progress
+- [copilot-dev-os](https://github.com/Mingz6/copilot-dev-os) — Personal Dev OS for VS Code Copilot: instructions, skills, agents, and MCP integrations
+- [worker-center](https://mingz.dev/projects/worker-center/) — Dockerized scheduled job runner with LLM triage and iMessage alerts (write-up; the code isn't public yet)
+- [pr-reviewer-daemon](https://mingz.dev/projects/pr-reviewer-daemon/) — Autonomous AI code reviewer that polls GitHub and posts inline comments (write-up; the code isn't public)
 - [mingz.dev](https://mingz.dev/) — Personal portfolio and blog (Astro + SolidJS + Azure SWA)
 
 ## Community & Side Projects
 
-- [VamAi](https://github.com/Mingz6/VamAi) — Landing page for Vancouver AI Meetup
 - [GitHubBot](https://github.com/Mingz6/GitHubBot) — Automated GitHub profile activity bot
 - [MeetMate](https://github.com/Mingz6/MeetMate) — macOS meeting assistant with on-device whisper transcription + local LLM summaries
 
