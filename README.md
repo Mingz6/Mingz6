@@ -17,7 +17,7 @@ Senior Software Engineer in Vancouver, Canada · Remote. I build production syst
 - [neuro-ming](https://github.com/Mingz6/neuro-ming) — AI VTuber assistant built one milestone at a time: a chatbot with a personality and voice output today, real-time voice input in progress
 - [copilot-dev-os](https://github.com/Mingz6/copilot-dev-os) — Personal Dev OS for VS Code Copilot: instructions, skills, agents, and MCP integrations
 - [worker-center](https://mingz.dev/projects/worker-center/) — Dockerized scheduled job runner with LLM triage and iMessage alerts (write-up; the code isn't public yet)
-- [pr-reviewer-daemon](https://mingz.dev/projects/pr-reviewer-daemon/) — Autonomous AI code reviewer that polls GitHub and posts inline comments (write-up; the code isn't public)
+- [pr-reviewer-daemon](https://mingz.dev/projects/pr-reviewer-daemon/) — Autonomous AI code reviewer that polls GitHub and posts inline comments (archived Nov 2026; write-up only, the code isn't public)
 - [mingz.dev](https://mingz.dev/) — Personal portfolio and blog (Astro + SolidJS + Azure SWA)
 
 ## Community & Side Projects
