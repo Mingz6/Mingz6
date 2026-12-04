@@ -42,7 +42,7 @@ Senior Software Engineer in Vancouver, Canada · Remote. I build production syst
 ## Recent Build Log
 
 <!-- BUILDLOG_START -->
-- **2026-11-30** — Published Feinwerk Auto: a fictional car shop site in four languages, built by AI agents in 12 CI-gated runs, Lighthouse 100 on a throttled phone `astro` `ai` `web`
+- **2026-11-30** — Published Feinwerk Auto: a fictional car shop site in four languages, built in 12 CI-gated runs, Lighthouse 100 on a throttled phone `astro` `ai` `web`
 - **2026-07-08** — Completed GitHub Certified: Agentic AI Developer (GH-600, Beta) training and set up a working agent on GitHub `ai`
 - **2026-07-08** — Automated nightly incremental rebuild of the brain semantic index via launchd, as a safety net alongside per-repo git hooks `ai` `typescript`
 - **2026-07-08** — Added 2 new worker-center monitors — WeChat key decrypt-watch and Outlook token health — catching auth/session issues before they break things `python` `bot`
